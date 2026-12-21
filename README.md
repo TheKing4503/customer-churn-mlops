@@ -7,7 +7,7 @@ L'objectif est de prédire le désabonnement des clients (*Telco Customer Churn*
 
 ## Équipe projet
 - **Étudiant A (`TheKing4503`)** — Branche `feat/optuna-random-forest` : Initialisation du dépôt, pipeline de prétraitement commun, optimisation **Random Forest** et évaluation finale.
-- **Étudiant B** — Branche `feat/optuna-logistic-regression` : Optimisation **Logistic Regression** et revue de code croisée.
+- **Étudiant B (`Raphlamenace`)** — Branche `feat/optuna-logistic-regression` : Optimisation **Logistic Regression** et revue de code croisée.
 
 ---
 
