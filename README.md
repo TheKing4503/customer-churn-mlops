@@ -5,13 +5,13 @@ L'objectif est de prédire le désabonnement des clients (*Telco Customer Churn*
 
 ---
 
-## 👥 Équipe projet
+## Équipe projet
 - **Étudiant A (`TheKing4503`)** — Branche `feat/optuna-random-forest` : Initialisation du dépôt, pipeline de prétraitement commun, optimisation **Random Forest** et évaluation finale.
 - **Étudiant B** — Branche `feat/optuna-logistic-regression` : Optimisation **Logistic Regression** et revue de code croisée.
 
 ---
 
-## 🏗️ Structure du dépôt
+## Structure du dépôt
 ```text
 customer-churn-mlops/
 ├── .gitignore                 # Exclut mlruns/, caches Python et images temporaires
@@ -26,7 +26,7 @@ customer-churn-mlops/
 
 ---
 
-## ⚙️ Installation de l'environnement
+## Installation de l'environnement
 
 ### Avec Conda (recommandé)
 ```bash
@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📈 Configuration du serveur MLflow
+## Configuration du serveur MLflow
 
 Ouvrir un terminal dédié et lancer l'interface de suivi MLflow :
 ```bash
@@ -59,7 +59,7 @@ mlflow ui
 
 ---
 
-## 🚀 Lancer les deux études d'optimisation Optuna
+## Lancer les deux études d'optimisation Optuna
 
 Dans un second terminal (avec le serveur MLflow actif) :
 
@@ -76,7 +76,7 @@ Dans un second terminal (avec le serveur MLflow actif) :
 
 ---
 
-## 🏆 Résultats et reproduction du meilleur modèle
+## Résultats et reproduction du meilleur modèle
 
 ### Comparaison sur l'ensemble de Validation (1 056 clients)
 | Métrique | Random Forest (`trial_20`) | Logistic Regression (`trial_18`) |
